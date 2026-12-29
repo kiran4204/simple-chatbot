@@ -1,4 +1,4 @@
-# simple-chatbot
+# Simple-Chatbot
 Beginner-friendly Python chatbot that replies to typed messages using keyword rules.
 
 ## How it works
